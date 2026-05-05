@@ -6,7 +6,16 @@ class ColumnsScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(title: Text("Columns Screen"), centerTitle: true),
+      appBar: AppBar(
+        title: Text("Columns Screen"),
+        centerTitle: true,
+        leading: IconButton(
+          onPressed: () {
+            Navigator.pop(context);
+          },
+          icon: Icon(Icons.arrow_back_ios),
+        ),
+      ),
       body: Container(
         color: Colors.green,
         child: Column(

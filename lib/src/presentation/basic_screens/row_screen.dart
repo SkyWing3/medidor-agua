@@ -9,7 +9,7 @@ class RowScreen extends StatelessWidget {
       appBar: AppBar(title: Text("Row Screen"), centerTitle: true),
       body: Container(
         padding: EdgeInsets.symmetric(horizontal: 12, vertical: 34),
-        margin: EdgeInsets.all(64),
+        margin: EdgeInsets.all(18),
         color: Colors.green,
         child: Row(
           mainAxisAlignment: MainAxisAlignment.center,
