@@ -1,0 +1,17 @@
+<?php
+
+use Illuminate\Http\Request;
+use Illuminate\Support\Facades\Route;
+use App\Http\Controllers\AuthController;
+
+Route::get('/user', function (Request $request) {
+    return $request->user();
+})->middleware('auth:sanctum');
+
+Route::post("/v1/auth/login", [AuthController::class, 'funLogin']);
+Route::post("/v1/auth/register", [AuthController::class, 'funRegistro']);
+
+Route::middleware('auth:sanctum')->group(function () {
+    Route::get("/v1/auth/profile", [AuthController::class, 'funPerfil']);
+    Route::post("/v1/auth/logout", [AuthController::class, 'funSalir']);
+});

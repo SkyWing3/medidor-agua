@@ -1,22 +1,22 @@
 # Miscellaneous
-*.class
-*.log
-*.pyc
-*.swp
-.DS_Store
-.atom/
-.build/
-.buildlog/
-.history
-.svn/
-.swiftpm/
-migrate_working_dir/
+mobile-app/*.class
+mobile-app/*.log
+mobile-app/*.pyc
+mobile-app/*.swp
+mobile-app/.DS_Store
+mobile-app/.atom/
+mobile-app/.build/
+mobile-app/.buildlog/
+mobile-app/.history
+mobile-app/.svn/
+mobile-app/.swiftpm/
+mobile-app/migrate_working_dir/
 
 # IntelliJ related
-*.iml
-*.ipr
-*.iws
-.idea/
+mobile-app/*.iml
+mobile-app/*.ipr
+mobile-app/*.iws
+mobile-app/.idea/
 
 # The .vscode folder contains launch configuration and tasks you configure in
 # VS Code which you may wish to be included in version control, so this line
@@ -24,22 +24,51 @@ migrate_working_dir/
 #.vscode/
 
 # Flutter/Dart/Pub related
-**/doc/api/
-**/ios/Flutter/.last_build_id
-.dart_tool/
-.flutter-plugins-dependencies
-.pub-cache/
-.pub/
-/build/
-/coverage/
+mobile-app/**/doc/api/
+mobile-app/**/ios/Flutter/.last_build_id
+mobile-app/.dart_tool/
+mobile-app/.flutter-plugins-dependencies
+mobile-app/.pub-cache/
+mobile-app/.pub/
+mobile-app/build/
+mobile-app/coverage/
 
 # Symbolication related
-app.*.symbols
+mobile-app/app.*.symbols
 
 # Obfuscation related
-app.*.map.json
+mobile-app/app.*.map.json
 
 # Android Studio will place build artifacts here
-/android/app/debug
-/android/app/profile
-/android/app/release
+mobile-app/android/app/debug
+mobile-app/android/app/profile
+mobile-app/android/app/release
+
+
+# Laravel Backend
+backend/*.log
+backend/.DS_Store
+backend/.env
+backend/.env.backup
+backend/.env.production
+backend/.phpactor.json
+backend/.phpunit.result.cache
+backend/.codex
+backend/.cursor/
+backend/.idea
+backend/.nova
+backend/.phpunit.cache
+backend/.vscode
+backend/.zed
+backend/auth.json
+backend/node_modules
+backend/public/build
+backend/public/hot
+backend/public/storage
+backend/storage/*.key
+backend/storage/pail
+backend/vendor
+backend/_ide_helper.php
+backend/Homestead.json
+backend/Homestead.yaml
+backend/Thumbs.db
